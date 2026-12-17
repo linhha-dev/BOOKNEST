@@ -1,0 +1,6 @@
+{
+  "name": "Study Planner",
+  "description": "Ứng dụng quản lý công việc học tập dành cho sinh viên",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
